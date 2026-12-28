@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "820044538677",
+    "project_id": "kyouno1kyokuapp",
+    "storage_bucket": "kyouno1kyokuapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:820044538677:android:f07baa34a89fe157aa227c",
+        "android_client_info": {
+          "package_name": "com.example.kyouno1kyokuapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6CUZP3ErC2hCFpBgxMCZ0_sqFxEvLb1o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
